@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Novo Chamado</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="sistema-page">
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+        <div class="top-search">
+            Buscar no sistema...
+        </div>
+
+        <div class="top-user">
+            <strong id="nomeTopo">Usuário</strong>
+            <span>Usuário</span>
+        </div>
+
+    </header>
+
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            Atendimento
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="sidebar-link">
+                Dashboard
+            </a>
+
+            <a href="novo-chamado.html" class="sidebar-link active">
+                Novo Chamado
+            </a>
+
+            <a href="chamados.html" class="sidebar-link">
+                Meus Chamados
+            </a>
+
+            <a href="perfil.html" class="sidebar-link">
+                Perfil
+            </a>
+
+            <a href="faq.html" class="sidebar-link">
+                Ajuda / FAQ
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" onclick="sair()">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <section class="page-header">
+
+            <div>
+                <h1>Novo Chamado</h1>
+
+                <p>
+                    Preencha as informações abaixo para abrir
+                    uma solicitação de suporte.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="chamado-form-card">
+
+            <form id="chamadoForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="categoria">
+                            Categoria *
+                        </label>
+
+                        <select id="categoria" required>
+                            <option value="">
+                                Selecione uma categoria
+                            </option>
+
+                            <option value="Acesso">
+                                Acesso
+                            </option>
+
+                            <option value="Software">
+                                Software
+                            </option>
+
+                            <option value="Hardware">
+                                Hardware
+                            </option>
+
+                            <option value="Rede">
+                                Rede / Internet
+                            </option>
+
+                            <option value="E-mail">
+                                E-mail
+                            </option>
+
+                            <option value="Outros">
+                                Outros
+                            </option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="prioridade">
+                            Prioridade *
+                        </label>
+
+                        <select id="prioridade" required>
+
+                            <option value="">
+                                Selecione a prioridade
+                            </option>
+
+                            <option value="Baixa">
+                                Baixa
+                            </option>
+
+                            <option value="Média">
+                                Média
+                            </option>
+
+                            <option value="Alta">
+                                Alta
+                            </option>
+
+                            <option value="Urgente">
+                                Urgente
+                            </option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="titulo">
+                        Título *
+                    </label>
+
+                    <input type="text" id="titulo" maxlength="100" placeholder="Ex.: Não consigo acessar o sistema"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="descricao">
+                        Descrição *
+                    </label>
+
+                    <textarea id="descricao" maxlength="1000"
+                        placeholder="Descreva o problema com o máximo de detalhes possível..." required></textarea>
+
+                    <div class="contador">
+                        <span id="contadorDescricao">0</span>/1000
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="anexo">
+                        Anexo
+                    </label>
+
+                    <div class="upload-area">
+
+                        <input type="file" id="anexo" accept=".png,.jpg,.jpeg,.pdf">
+
+                        <p>
+                            Clique para anexar ou arraste um arquivo
+                        </p>
+
+                        <small>
+                            PNG, JPG ou PDF — máximo 5 MB
+                        </small>
+
+                    </div>
+
+                    <p id="nomeArquivo"></p>
+
+                </div>
+
+
+                <div id="mensagemChamado"></div>
+
+
+                <div class="form-actions">
+
+                    <a href="dashboard.html" class="btn-cancelar">
+                        Cancelar
+                    </a>
+
+                    <button type="submit" class="btn-enviar">
+                        Enviar Chamado
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="js/novo-chamado.js"></script>
+
+</body>
+
+</html>

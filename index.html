@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="login-page">
+
+    <main class="login-container">
+
+        <!-- LADO ESQUERDO -->
+        <section class="login-left">
+
+            <div class="logo-area">
+                <h1>TechServices</h1>
+                <p>Suporte que conecta soluções.</p>
+            </div>
+
+            <div class="login-card">
+
+                <h2>Acessar sua conta</h2>
+                <p class="subtitle">
+                    Entre com suas credenciais para acessar o portal.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+
+                        <input type="password" id="senha" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="login-options">
+
+                        <label class="remember">
+                            <input type="checkbox">
+                            Lembrar de mim
+                        </label>
+
+                        <a href="#">Esqueci minha senha</a>
+
+                    </div>
+
+                    <p id="mensagemErro"></p>
+
+                    <button type="submit" class="btn-login">
+                        Entrar
+                    </button>
+
+                </form>
+
+                <p class="support-text">
+                    Não tem uma conta?
+                    <a href="cadastro.html">Criar conta</a>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LADO DIREITO -->
+        <section class="login-banner">
+
+            <h2>
+                Centralize seus<br>
+                chamados.
+            </h2>
+
+            <p>
+                Abra, acompanhe e resolva solicitações de
+                suporte em uma experiência simples e
+                organizada.
+            </p>
+
+            <div class="example-ticket">
+
+                <span>Chamado #2024-0012</span>
+
+                <h3>
+                    Não consigo acessar o sistema
+                </h3>
+
+                <div class="ticket-status">
+                    Em andamento
+                </div>
+
+                <small>
+                    Atualizado há 15 min
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

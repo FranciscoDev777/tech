@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Chamados</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="sistema-page">
+
+
+    <!-- TOPO -->
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+
+        <div class="top-search" id="tituloTopo">
+            Painel Técnico
+        </div>
+
+
+        <div class="top-user">
+
+            <strong id="nomeTopo">
+                Usuário
+            </strong>
+
+            <span id="tipoTopo">
+                Técnico
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title" id="tituloSidebar">
+            Atendimento
+        </div>
+
+
+        <nav>
+
+            <!-- APARECE SÓ PARA ADMIN -->
+
+            <a href="admin.html" id="linkAdminUsuarios" class="sidebar-link" style="display: none;">
+                Usuários
+            </a>
+
+
+            <a href="tecnico.html" class="sidebar-link active">
+                Chamados
+            </a>
+
+        </nav>
+
+
+        <button type="button" onclick="sair()" class="logout-btn">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+
+    <main class="main-content">
+
+
+        <section class="page-header">
+
+            <div>
+
+                <h1 id="tituloPagina">
+                    Painel Técnico
+                </h1>
+
+                <p id="subtituloPagina">
+                    Consulte e gerencie os chamados.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARDS -->
+
+        <section class="dashboard-cards">
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-total">
+                </div>
+
+                <div>
+
+                    <strong id="totalChamados">
+                        0
+                    </strong>
+
+                    <span>
+                        Total de chamados
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-aberto">
+                </div>
+
+                <div>
+
+                    <strong id="totalAbertos">
+                        0
+                    </strong>
+
+                    <span>
+                        Abertos
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-andamento">
+                </div>
+
+                <div>
+
+                    <strong id="totalAndamento">
+                        0
+                    </strong>
+
+                    <span>
+                        Em andamento
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-concluido">
+                </div>
+
+                <div>
+
+                    <strong id="totalConcluidos">
+                        0
+                    </strong>
+
+                    <span>
+                        Concluídos
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FILTROS -->
+
+        <section class="filtros-card">
+
+            <div class="form-group">
+
+                <label for="busca">
+                    Buscar chamado
+                </label>
+
+                <input id="busca" type="text" placeholder="Título, usuário ou categoria...">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="filtroStatus">
+                    Status
+                </label>
+
+                <select id="filtroStatus">
+
+                    <option value="">
+                        Todos
+                    </option>
+
+                    <option value="Aberto">
+                        Aberto
+                    </option>
+
+                    <option value="Em andamento">
+                        Em andamento
+                    </option>
+
+                    <option value="Concluído">
+                        Concluído
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="filtroPrioridade">
+                    Prioridade
+                </label>
+
+                <select id="filtroPrioridade">
+
+                    <option value="">
+                        Todas
+                    </option>
+
+                    <option value="Baixa">
+                        Baixa
+                    </option>
+
+                    <option value="Média">
+                        Média
+                    </option>
+
+                    <option value="Alta">
+                        Alta
+                    </option>
+
+                    <option value="Urgente">
+                        Urgente
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABELA -->
+
+        <section class="table-card">
+
+
+            <div class="table-title-row">
+
+                <h2>
+                    Chamados
+                </h2>
+
+                <span id="quantidadeChamados">
+                    0 chamados
+                </span>
+
+            </div>
+
+
+            <div class="table-responsive">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>#</th>
+
+                            <th>
+                                Usuário
+                            </th>
+
+                            <th>
+                                Título
+                            </th>
+
+                            <th>
+                                Categoria
+                            </th>
+
+                            <th>
+                                Prioridade
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Ação
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="tabelaChamados">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/tecnico.js"></script>
+
+</body>
+
+</html>

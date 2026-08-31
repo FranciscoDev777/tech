@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Detalhes do Chamado</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="sistema-page">
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+        <div class="top-search">
+            Buscar no sistema...
+        </div>
+
+        <div class="top-user">
+            <strong id="nomeTopo">Usuário</strong>
+            <span>Usuário</span>
+        </div>
+
+    </header>
+
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            Atendimento
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="sidebar-link">
+                Dashboard
+            </a>
+
+            <a href="novo-chamado.html" class="sidebar-link">
+                Novo Chamado
+            </a>
+
+            <a href="chamados.html" class="sidebar-link active">
+                Meus Chamados
+            </a>
+
+            <a href="perfil.html" class="sidebar-link">
+                Perfil
+            </a>
+
+            <a href="faq.html" class="sidebar-link">
+                Ajuda / FAQ
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" onclick="sair()">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <section class="page-header">
+
+            <div>
+                <a href="chamados.html" class="voltar-link">
+                    ← Voltar para chamados
+                </a>
+
+                <h1 id="tituloChamado">
+                    Carregando...
+                </h1>
+
+                <p id="numeroChamado">
+                    Chamado
+                </p>
+            </div>
+
+        </section>
+
+
+        <div class="detalhes-grid">
+
+            <!-- ESQUERDA -->
+            <section>
+
+                <div class="detalhes-card">
+
+                    <div class="detalhes-topo">
+
+                        <h2>Informações do chamado</h2>
+
+                        <span id="statusChamado" class="status-badge">
+                            -
+                        </span>
+
+                    </div>
+
+
+                    <div class="detalhes-info-grid">
+
+                        <div>
+                            <span>Categoria</span>
+                            <strong id="categoriaChamado">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Prioridade</span>
+                            <strong id="prioridadeChamado">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Aberto em</span>
+                            <strong id="dataAbertura">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Última atualização</span>
+                            <strong id="dataAtualizacao">-</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="descricao-box">
+
+                        <span>Descrição</span>
+
+                        <p id="descricaoChamado">
+                            -
+                        </p>
+
+                    </div>
+
+
+                    <div id="anexoContainer" class="anexo-box" style="display: none;">
+
+                        <span>Anexo</span>
+
+                        <p id="anexoChamado">
+                            -
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HISTÓRICO / MENSAGENS -->
+                <div class="detalhes-card mensagens-card">
+
+                    <h2>
+                        Histórico do atendimento
+                    </h2>
+
+                    <div id="listaMensagens" class="lista-mensagens">
+
+                        <p class="mensagem-vazia">
+                            Carregando mensagens...
+                        </p>
+
+                    </div>
+
+
+                    <form id="mensagemForm">
+
+                        <label for="mensagem">
+                            Adicionar mensagem
+                        </label>
+
+                        <textarea id="mensagem" placeholder="Digite sua mensagem..." maxlength="1000"
+                            required></textarea>
+
+                        <div class="mensagem-actions">
+
+                            <span id="mensagemResposta"></span>
+
+                            <button type="submit" class="btn-enviar">
+                                Enviar mensagem
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <!-- DIREITA -->
+            <aside class="detalhes-lateral">
+
+                <div class="detalhes-card">
+
+                    <h2>Status</h2>
+
+                    <div class="status-atual-box">
+
+                        <span>Status atual</span>
+
+                        <strong id="statusLateral">
+                            -
+                        </strong>
+
+                    </div>
+
+                    <p class="status-ajuda">
+                        O status será atualizado conforme
+                        o andamento do atendimento.
+                    </p>
+
+                </div>
+
+
+                <div class="detalhes-card">
+
+                    <h2>Solicitante</h2>
+
+                    <div class="solicitante-box">
+
+                        <div class="avatar-detalhes">
+                            <span id="avatarLetra">
+                                U
+                            </span>
+                        </div>
+
+                        <div>
+                            <strong id="nomeSolicitante">
+                                Usuário
+                            </strong>
+
+                            <span id="emailSolicitante">
+                                -
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="js/detalhes-chamado.js"></script>
+
+</body>
+
+</html>

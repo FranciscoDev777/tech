@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Ajuda / FAQ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="sistema-page">
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+        <div class="top-search">
+            Buscar no sistema...
+        </div>
+
+        <div class="top-user">
+            <strong id="nomeTopo">Usuário</strong>
+            <span>Usuário</span>
+        </div>
+
+    </header>
+
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            Atendimento
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="sidebar-link">
+                Dashboard
+            </a>
+
+            <a href="novo-chamado.html" class="sidebar-link">
+                Novo Chamado
+            </a>
+
+            <a href="chamados.html" class="sidebar-link">
+                Meus Chamados
+            </a>
+
+            <a href="perfil.html" class="sidebar-link">
+                Perfil
+            </a>
+
+            <a href="faq.html" class="sidebar-link active">
+                Ajuda / FAQ
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" onclick="sair()">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <section class="page-header">
+
+            <div>
+                <h1>Ajuda / FAQ</h1>
+
+                <p>
+                    Encontre respostas para as dúvidas mais frequentes.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="faq-search-card">
+
+            <h2>Como podemos ajudar?</h2>
+
+            <p>
+                Pesquise uma dúvida ou consulte as perguntas abaixo.
+            </p>
+
+            <input type="text" id="buscaFaq" placeholder="Digite sua dúvida...">
+
+        </section>
+
+
+        <section class="faq-container">
+
+            <div class="faq-item">
+
+                <button class="faq-pergunta">
+                    Como abrir um novo chamado?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-resposta">
+                    <p>
+                        Acesse a opção "Novo Chamado" no menu lateral,
+                        selecione a categoria, prioridade, informe um
+                        título, descreva o problema e clique em
+                        "Enviar Chamado".
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-pergunta">
+                    Como acompanhar meus chamados?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-resposta">
+                    <p>
+                        Entre em "Meus Chamados". Nessa tela você poderá
+                        visualizar seus chamados, status, prioridade,
+                        categoria e acessar os detalhes de cada solicitação.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-pergunta">
+                    Quais são os status de um chamado?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-resposta">
+                    <p>
+                        Os chamados podem possuir os status "Aberto",
+                        "Em andamento" e "Concluído".
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-pergunta">
+                    Posso anexar arquivos ao chamado?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-resposta">
+                    <p>
+                        Sim. Na tela de abertura do chamado existe um campo
+                        para anexos em formatos como PNG, JPG e PDF.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-pergunta">
+                    Como alterar meus dados?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-resposta">
+                    <p>
+                        Acesse a opção "Perfil". Nessa área você poderá
+                        atualizar seu nome, e-mail, telefone,
+                        departamento e também alterar sua senha.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-pergunta">
+                    Esqueci minha senha. O que faço?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-resposta">
+                    <p>
+                        Nesta versão do sistema a recuperação automática
+                        de senha ainda não está disponível. A funcionalidade
+                        poderá ser implementada posteriormente.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="faq-support">
+
+            <div>
+                <h2>Ainda precisa de ajuda?</h2>
+
+                <p>
+                    Abra um chamado e nossa equipe poderá analisar sua solicitação.
+                </p>
+            </div>
+
+            <a href="novo-chamado.html" class="btn-primary">
+                Abrir Chamado
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/faq.js"></script>
+
+</body>
+
+</html>

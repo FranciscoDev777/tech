@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        TechServices | Detalhes do Chamado
+    </title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="sistema-page">
+
+
+    <!-- TOPO -->
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+
+        <div class="top-search" id="tituloTopo">
+            Painel Técnico
+        </div>
+
+
+        <div class="top-user">
+
+            <strong id="nomeTopo">
+                Usuário
+            </strong>
+
+            <span id="tipoTopo">
+                Suporte
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title" id="tituloSidebar">
+            Atendimento
+        </div>
+
+
+        <nav>
+
+
+            <!-- SÓ APARECE PARA ADMIN -->
+
+            <a href="admin.html" id="linkUsuariosAdmin" class="sidebar-link" style="display: none;">
+                Usuários
+            </a>
+
+
+            <a href="tecnico.html" class="sidebar-link active">
+                Chamados
+            </a>
+
+
+        </nav>
+
+
+        <button class="logout-btn" type="button" onclick="sair()">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+
+    <main class="main-content">
+
+
+        <section class="page-header">
+
+            <div>
+
+                <a href="tecnico.html" class="voltar-link">
+                    ← Voltar para chamados
+                </a>
+
+
+                <h1 id="tituloChamado">
+                    Carregando...
+                </h1>
+
+
+                <p id="numeroChamado">
+                    Chamado
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <div class="detalhes-grid">
+
+
+            <!-- =========================
+           CONTEÚDO PRINCIPAL
+      ========================== -->
+
+            <section>
+
+
+                <div class="detalhes-card">
+
+
+                    <div class="detalhes-topo">
+
+                        <h2>
+                            Informações do chamado
+                        </h2>
+
+
+                        <span id="statusChamado" class="status-badge">
+                            -
+                        </span>
+
+                    </div>
+
+
+                    <div class="detalhes-info-grid">
+
+
+                        <div>
+
+                            <span>
+                                Solicitante
+                            </span>
+
+                            <strong id="usuarioChamado">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                E-mail
+                            </span>
+
+                            <strong id="emailChamado">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Categoria
+                            </span>
+
+                            <strong id="categoriaChamado">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Prioridade
+                            </span>
+
+                            <strong id="prioridadeChamado">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Aberto em
+                            </span>
+
+                            <strong id="dataAbertura">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Última atualização
+                            </span>
+
+                            <strong id="dataAtualizacao">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="descricao-box">
+
+                        <span>
+                            Descrição
+                        </span>
+
+                        <p id="descricaoChamado">
+                            -
+                        </p>
+
+                    </div>
+
+
+                    <div id="anexoContainer" class="anexo-box" style="display: none;">
+
+                        <span>
+                            Anexo
+                        </span>
+
+                        <p id="anexoChamado">
+                            -
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- =========================
+             MENSAGENS
+        ========================== -->
+
+                <div class="detalhes-card mensagens-card">
+
+                    <h2>
+                        Histórico do atendimento
+                    </h2>
+
+
+                    <div id="listaMensagens" class="lista-mensagens">
+
+                        <p class="mensagem-vazia">
+                            Carregando mensagens...
+                        </p>
+
+                    </div>
+
+
+                    <form id="mensagemForm">
+
+                        <label for="mensagem">
+                            Responder usuário
+                        </label>
+
+
+                        <textarea id="mensagem" placeholder="Digite uma resposta..." maxlength="1000"
+                            required></textarea>
+
+
+                        <div class="mensagem-actions">
+
+                            <span id="mensagemResposta">
+                            </span>
+
+
+                            <button type="submit" class="btn-enviar">
+                                Enviar resposta
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                </div>
+
+
+            </section>
+
+
+            <!-- =========================
+           LATERAL
+      ========================== -->
+
+            <aside class="detalhes-lateral">
+
+
+                <div class="detalhes-card">
+
+                    <h2>
+                        Alterar status
+                    </h2>
+
+
+                    <label for="alterarStatus" class="label-tecnico-status">
+                        Status do chamado
+                    </label>
+
+
+                    <select id="alterarStatus" class="status-select status-select-grande">
+
+                        <option value="Aberto">
+                            Aberto
+                        </option>
+
+                        <option value="Em andamento">
+                            Em andamento
+                        </option>
+
+                        <option value="Concluído">
+                            Concluído
+                        </option>
+
+                    </select>
+
+
+                    <button id="btnSalvarStatus" class="btn-enviar btn-status-tecnico" type="button">
+                        Salvar status
+                    </button>
+
+
+                    <p id="mensagemStatus" class="mensagem-status">
+                    </p>
+
+                </div>
+
+
+                <div class="detalhes-card">
+
+                    <h2>
+                        Solicitante
+                    </h2>
+
+
+                    <div class="solicitante-box">
+
+
+                        <div class="avatar-detalhes">
+
+                            <span id="avatarLetra">
+                                U
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <strong id="nomeSolicitante">
+                                Usuário
+                            </strong>
+
+                            <span id="emailSolicitante">
+                                -
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </aside>
+
+
+        </div>
+
+    </main>
+
+
+    <script src="js/detalhes-tecnico.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Administração</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="sistema-page">
+
+    <!-- =========================
+       TOPO
+  ========================== -->
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+        <div class="top-search">
+            Administração
+        </div>
+
+        <div class="top-user">
+
+            <strong id="nomeTopo">
+                Administrador
+            </strong>
+
+            <span>
+                Admin
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+       MENU LATERAL
+  ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            Administração
+        </div>
+
+        <nav>
+
+            <a href="admin.html" class="sidebar-link active">
+                Usuários
+            </a>
+
+            <a href="tecnico.html" class="sidebar-link">
+                Chamados
+            </a>
+
+        </nav>
+
+
+        <button type="button" onclick="sair()" class="logout-btn">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <!-- =========================
+       CONTEÚDO
+  ========================== -->
+
+    <main class="main-content">
+
+
+        <!-- CABEÇALHO -->
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>
+                    Administração
+                </h1>
+
+                <p>
+                    Gerencie usuários e técnicos do sistema.
+                </p>
+
+            </div>
+
+
+            <button id="btnNovoTecnico" class="btn-primary" type="button">
+                + Adicionar Técnico
+            </button>
+
+        </section>
+
+
+        <!-- =========================
+         CARDS
+    ========================== -->
+
+        <section class="dashboard-cards">
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-total">
+                </div>
+
+                <div>
+
+                    <strong id="totalUsuarios">
+                        0
+                    </strong>
+
+                    <span>
+                        Contas cadastradas
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-aberto">
+                </div>
+
+                <div>
+
+                    <strong id="usuariosComuns">
+                        0
+                    </strong>
+
+                    <span>
+                        Usuários
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-andamento">
+                </div>
+
+                <div>
+
+                    <strong id="totalTecnicos">
+                        0
+                    </strong>
+
+                    <span>
+                        Técnicos
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-concluido">
+                </div>
+
+                <div>
+
+                    <strong id="totalAdmins">
+                        0
+                    </strong>
+
+                    <span>
+                        Administradores
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+         FILTROS
+    ========================== -->
+
+        <section class="filtros-card">
+
+            <div class="form-group">
+
+                <label for="buscaUsuario">
+                    Buscar usuário
+                </label>
+
+                <input id="buscaUsuario" type="text" placeholder="Nome ou e-mail...">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="filtroTipo">
+                    Tipo
+                </label>
+
+                <select id="filtroTipo">
+
+                    <option value="">
+                        Todos
+                    </option>
+
+                    <option value="usuario">
+                        Usuário
+                    </option>
+
+                    <option value="tecnico">
+                        Técnico
+                    </option>
+
+                    <option value="admin">
+                        Administrador
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+         TABELA
+    ========================== -->
+
+        <section class="table-card">
+
+            <div class="table-title-row">
+
+                <h2>
+                    Usuários cadastrados
+                </h2>
+
+                <span id="quantidadeUsuarios">
+                    0 usuários
+                </span>
+
+            </div>
+
+
+            <div class="table-responsive">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                ID
+                            </th>
+
+                            <th>
+                                Nome
+                            </th>
+
+                            <th>
+                                E-mail
+                            </th>
+
+                            <th>
+                                Departamento
+                            </th>
+
+                            <th>
+                                Tipo
+                            </th>
+
+                            <th>
+                                Ação
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="tabelaUsuarios">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+       MODAL NOVO TÉCNICO
+  ========================== -->
+
+    <div id="modalTecnico" class="modal-overlay">
+
+        <div class="modal-card">
+
+            <div class="modal-topo">
+
+                <div>
+
+                    <h2>
+                        Adicionar Técnico
+                    </h2>
+
+                    <p>
+                        Cadastre um novo técnico no sistema.
+                    </p>
+
+                </div>
+
+
+                <button id="fecharModalTecnico" class="modal-fechar" type="button">
+                    ×
+                </button>
+
+            </div>
+
+
+            <form id="formTecnico">
+
+
+                <div class="form-group">
+
+                    <label for="tecnicoNome">
+                        Nome completo
+                    </label>
+
+                    <input id="tecnicoNome" type="text" placeholder="Nome do técnico" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tecnicoEmail">
+                        E-mail
+                    </label>
+
+                    <input id="tecnicoEmail" type="email" placeholder="tecnico@email.com" required>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="tecnicoTelefone">
+                            Telefone
+                        </label>
+
+                        <input id="tecnicoTelefone" type="text" placeholder="(12) 99999-9999">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="tecnicoDepartamento">
+                            Departamento
+                        </label>
+
+                        <input id="tecnicoDepartamento" type="text" value="TI">
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tecnicoSenha">
+                        Senha inicial
+                    </label>
+
+                    <input id="tecnicoSenha" type="password" placeholder="Mínimo 4 caracteres" minlength="4" required>
+
+                </div>
+
+
+                <div id="mensagemTecnico" class="mensagem-perfil">
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button id="cancelarTecnico" class="btn-cancelar" type="button">
+                        Cancelar
+                    </button>
+
+
+                    <button class="btn-enviar" type="submit">
+                        Cadastrar Técnico
+                    </button>
+
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="js/admin.js"></script>
+</body>
+</html>

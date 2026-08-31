@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Perfil</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="sistema-page">
+
+    <!-- TOPO -->
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+        <div class="top-search">
+            Buscar no sistema...
+        </div>
+
+        <div class="top-user">
+
+            <div class="top-user-foto">
+
+                <img id="fotoTopo" src="" alt="Foto de perfil" style="display: none;">
+
+                <span id="letraTopo">
+                    U
+                </span>
+
+            </div>
+
+            <div>
+
+                <strong id="nomeTopo">
+                    Usuário
+                </strong>
+
+                <span id="tipoTopo">
+                    Usuário
+                </span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            Atendimento
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="sidebar-link">
+                Dashboard
+            </a>
+
+            <a href="novo-chamado.html" class="sidebar-link">
+                Novo Chamado
+            </a>
+
+            <a href="chamados.html" class="sidebar-link">
+                Meus Chamados
+            </a>
+
+            <a href="perfil.html" class="sidebar-link active">
+                Perfil
+            </a>
+
+            <a href="faq.html" class="sidebar-link">
+                Ajuda / FAQ
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" onclick="sair()" type="button">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+
+    <main class="main-content">
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>
+                    Perfil
+                </h1>
+
+                <p>
+                    Gerencie suas informações pessoais e de acesso.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <div class="perfil-grid">
+
+
+            <!-- =========================
+           LADO ESQUERDO
+      ========================== -->
+
+            <section>
+
+
+                <!-- INFORMAÇÕES -->
+
+                <div class="perfil-card">
+
+                    <h2>
+                        Informações pessoais
+                    </h2>
+
+                    <form id="perfilForm">
+
+
+                        <div class="form-group">
+
+                            <label for="nome">
+                                Nome completo
+                            </label>
+
+                            <input type="text" id="nome" required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                E-mail
+                            </label>
+
+                            <input type="email" id="email" required>
+
+                        </div>
+
+
+                        <div class="form-row">
+
+
+                            <div class="form-group">
+
+                                <label for="telefone">
+                                    Telefone
+                                </label>
+
+                                <input type="text" id="telefone" placeholder="(12) 99999-9999">
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="departamento">
+                                    Departamento
+                                </label>
+
+                                <input type="text" id="departamento" placeholder="Ex.: Financeiro">
+
+                            </div>
+
+                        </div>
+
+
+                        <div id="mensagemPerfil" class="mensagem-perfil">
+                        </div>
+
+
+                        <div class="form-actions">
+
+                            <button type="submit" class="btn-enviar">
+                                Salvar alterações
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- SENHA -->
+
+                <div class="perfil-card">
+
+                    <h2>
+                        Alterar senha
+                    </h2>
+
+                    <form id="senhaForm">
+
+
+                        <div class="form-group">
+
+                            <label for="senhaAtual">
+                                Senha atual
+                            </label>
+
+                            <input type="password" id="senhaAtual" required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="novaSenha">
+                                Nova senha
+                            </label>
+
+                            <input type="password" id="novaSenha" required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="confirmarNovaSenha">
+                                Confirmar nova senha
+                            </label>
+
+                            <input type="password" id="confirmarNovaSenha" required>
+
+                        </div>
+
+
+                        <div id="mensagemSenha" class="mensagem-perfil">
+                        </div>
+
+
+                        <div class="form-actions">
+
+                            <button type="submit" class="btn-enviar">
+                                Alterar senha
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+           LADO DIREITO
+      ========================== -->
+
+            <aside>
+
+                <div class="perfil-card perfil-resumo">
+
+
+                    <!-- FOTO -->
+
+                    <div class="foto-perfil-preview">
+
+                        <img id="fotoPerfil" src="" alt="Foto de perfil" style="display: none;">
+
+                        <span id="avatarPerfil">
+                            U
+                        </span>
+
+                    </div>
+
+
+                    <h2 id="nomeResumo">
+                        Usuário
+                    </h2>
+
+
+                    <p id="emailResumo">
+                        usuario@email.com
+                    </p>
+
+
+                    <div class="perfil-info">
+
+                        <span>
+                            Departamento
+                        </span>
+
+                        <strong id="departamentoResumo">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="perfil-info">
+
+                        <span>
+                            Tipo de conta
+                        </span>
+
+                        <strong id="tipoResumo">
+                            Usuário
+                        </strong>
+
+                    </div>
+
+
+                    <!-- TROCAR FOTO -->
+
+                    <div class="foto-perfil-area">
+
+                        <h3>
+                            Foto de perfil
+                        </h3>
+
+                        <p class="foto-ajuda">
+                            JPG, PNG ou WEBP. Máximo 2 MB.
+                        </p>
+
+
+                        <input type="file" id="inputFotoPerfil" accept="image/png,image/jpeg,image/webp">
+
+
+                        <div id="previewNovaFoto" class="preview-nova-foto">
+                        </div>
+
+
+                        <button type="button" id="btnSalvarFoto" class="btn-enviar">
+                            Salvar foto
+                        </button>
+
+
+                        <p id="mensagemFoto">
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/perfil.js"></script>
+
+</body>
+
+</html>

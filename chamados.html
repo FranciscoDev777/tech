@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Meus Chamados</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="sistema-page">
+
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+        <div class="top-search">
+            Buscar no sistema...
+        </div>
+
+        <div class="top-user">
+            <strong id="nomeTopo">Usuário</strong>
+            <span>Usuário</span>
+        </div>
+
+    </header>
+
+
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            Atendimento
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="sidebar-link">
+                Dashboard
+            </a>
+
+            <a href="novo-chamado.html" class="sidebar-link">
+                Novo Chamado
+            </a>
+
+            <a href="chamados.html" class="sidebar-link active">
+                Meus Chamados
+            </a>
+
+            <a href="perfil.html" class="sidebar-link">
+                Perfil
+            </a>
+
+            <a href="faq.html" class="sidebar-link">
+                Ajuda / FAQ
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" onclick="sair()">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <section class="page-header">
+
+            <div>
+                <h1>Meus Chamados</h1>
+
+                <p>
+                    Consulte e acompanhe suas solicitações de suporte.
+                </p>
+            </div>
+
+            <a href="novo-chamado.html" class="btn-primary">
+                + Novo Chamado
+            </a>
+
+        </section>
+
+
+        <section class="filtros-card">
+
+            <div class="filtro-busca">
+
+                <label for="busca">
+                    Buscar chamado
+                </label>
+
+                <input type="text" id="busca" placeholder="Busque pelo título...">
+
+            </div>
+
+
+            <div class="filtro-item">
+
+                <label for="statusFiltro">
+                    Status
+                </label>
+
+                <select id="statusFiltro">
+
+                    <option value="">
+                        Todos
+                    </option>
+
+                    <option value="Aberto">
+                        Aberto
+                    </option>
+
+                    <option value="Em andamento">
+                        Em andamento
+                    </option>
+
+                    <option value="Concluído">
+                        Concluído
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filtro-item">
+
+                <label for="prioridadeFiltro">
+                    Prioridade
+                </label>
+
+                <select id="prioridadeFiltro">
+
+                    <option value="">
+                        Todas
+                    </option>
+
+                    <option value="Baixa">
+                        Baixa
+                    </option>
+
+                    <option value="Média">
+                        Média
+                    </option>
+
+                    <option value="Alta">
+                        Alta
+                    </option>
+
+                    <option value="Urgente">
+                        Urgente
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <section class="table-card">
+
+            <div class="table-title-row">
+
+                <h2>
+                    Chamados
+                </h2>
+
+                <span id="quantidadeChamados">
+                    0 chamados
+                </span>
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Título</th>
+                            <th>Categoria</th>
+                            <th>Prioridade</th>
+                            <th>Status</th>
+                            <th>Data</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaChamados">
+
+                        <tr>
+                            <td colspan="7">
+                                Carregando...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/chamados.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechServices | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="sistema-page">
+
+    <!-- TOPO -->
+    <header class="topbar">
+
+        <div class="top-logo">
+            TechServices
+        </div>
+
+        <div class="top-search">
+            Buscar no sistema...
+        </div>
+
+        <div class="top-user">
+            <strong id="nomeTopo">Usuário</strong>
+            <span>Usuário</span>
+        </div>
+
+    </header>
+
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-title">
+            Atendimento
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="sidebar-link active">
+                Dashboard
+            </a>
+
+            <a href="novo-chamado.html" class="sidebar-link">
+                Novo Chamado
+            </a>
+
+            <a href="chamados.html" class="sidebar-link">
+                Meus Chamados
+            </a>
+
+            <a href="perfil.html" class="sidebar-link">
+                Perfil
+            </a>
+
+            <a href="faq.html" class="sidebar-link">
+                Ajuda / FAQ
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" onclick="sair()">
+            Sair
+        </button>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+    <main class="main-content">
+
+        <section class="page-header">
+
+            <div>
+                <h1>Dashboard</h1>
+
+                <p>
+                    Bem-vindo!
+                    Aqui está um resumo dos seus chamados.
+                </p>
+            </div>
+
+            <a href="novo-chamado.html" class="btn-primary">
+                + Novo Chamado
+            </a>
+
+        </section>
+
+
+        <!-- CARDS -->
+        <section class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-total"></div>
+
+                <div>
+                    <strong id="totalChamados">0</strong>
+                    <span>Total de chamados</span>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-aberto"></div>
+
+                <div>
+                    <strong id="totalAbertos">0</strong>
+                    <span>Abertos</span>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-andamento"></div>
+
+                <div>
+                    <strong id="totalAndamento">0</strong>
+                    <span>Em andamento</span>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-icon icon-concluido"></div>
+
+                <div>
+                    <strong id="totalConcluidos">0</strong>
+                    <span>Concluídos</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABELA -->
+        <section class="table-card">
+
+            <h2>Chamados recentes</h2>
+
+            <div class="table-responsive">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Título</th>
+                            <th>Categoria</th>
+                            <th>Prioridade</th>
+                            <th>Status</th>
+                            <th>Atualizado em</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelaChamados">
+
+                        <tr>
+                            <td colspan="6">
+                                Carregando...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="table-footer">
+
+                <a href="chamados.html">
+                    Ver todos os chamados
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
